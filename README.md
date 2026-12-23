@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi all, I'm CalmRobin41 🚀
 
-<!--
-**CalmRobin41/CalmRobin41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · native Lithuanian, learning Italian
 
-Here are some ideas to get you started:
+**Things I build with:** Python & pandas, C++, SQL & PostgreSQL, Rust, Rust & WebAssembly, TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Big on basketball
+- Happiest with a coffee and a blank page
+
+### Things I'm into
+
+- side projects
+- testing
+
+### About me
+
+- ⚡ Big on open source
+- 🗣️ Conversational Lithuanian
+- 🌱 Learning Slovak and Spanish
+- 🔭 Currently building a game prototype
+
+_Always happy to talk shop._
